@@ -71,4 +71,6 @@ def test_write_mode_dry_run_suggests_apply_command(tmp_path):
             policy=policy,
         )
 
-    assert data["next_commands"] == ["kodex app-build 'Implement MVP' --apply"]
+    assert data["next_commands"] == [
+        f"kodex app-build 'Implement MVP' --path {str(tmp_path.resolve())!r} --apply"
+    ]
