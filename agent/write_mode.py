@@ -269,6 +269,7 @@ def run_write_mode(
         result["checks_ok"] = None
         result["diff_safe"] = None
         result["next_commands"] = [
+            f"kodex app-build {task!r} --apply",
             f"kodex app-build {task!r} --path {str(root)!r} --apply",
         ]
         return result
