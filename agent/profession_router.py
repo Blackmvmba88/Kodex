@@ -226,7 +226,7 @@ def _safety_notes(text: str, profession: str) -> list[str]:
     if any(keyword in text for keyword in _HIGH_STAKES_KEYWORDS):
         notes.extend([
             "Biomedical or medical language detected: keep this educational/simulation-only.",
-            "Do not diagnose, prescribe, treat, claim cures, or replace clinical judgment.",
+            "No diagnosis: Do not diagnose, prescribe, treat, claim cures, or replace clinical judgment.",
             "Prefer visual models, variables, measurements, and explicit limits.",
         ])
     return notes
